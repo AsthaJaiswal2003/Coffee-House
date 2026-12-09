@@ -1,0 +1,318 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brew Haven | Coffee Shop</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #f8f3ed;
+            color: #35251d;
+        }
+
+        /* Navbar */
+        header {
+            background: #2b1b14;
+            padding: 20px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: #d9a66b;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 25px;
+            font-size: 15px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #d9a66b;
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 85vh;
+            background:
+            linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+            url('https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=1600')
+            center/cover no-repeat;
+
+            display: flex;
+            align-items: center;
+            padding: 0 10%;
+            color: white;
+        }
+
+        .hero-content {
+            max-width: 600px;
+        }
+
+        .hero h1 {
+            font-size: 65px;
+            line-height: 1.15;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #d9a66b;
+        }
+
+        .hero p {
+            font-size: 18px;
+            line-height: 1.7;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #c58b50;
+            color: white;
+            padding: 14px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .btn:hover {
+            background: #9d6736;
+            transform: translateY(-3px);
+        }
+
+        /* About Section */
+        .about {
+            padding: 80px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 36px;
+            margin-bottom: 15px;
+            color: #4b2e20;
+        }
+
+        .about p {
+            max-width: 750px;
+            margin: auto;
+            line-height: 1.8;
+            color: #76645a;
+        }
+
+        /* Menu Section */
+        .menu {
+            padding: 70px 8%;
+            background: #efe5d9;
+            text-align: center;
+        }
+
+        .coffee-container {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .coffee-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+            transition: 0.3s;
+        }
+
+        .coffee-card:hover {
+            transform: translateY(-8px);
+        }
+
+        .coffee-card img {
+            width: 100%;
+            height: 230px;
+            object-fit: cover;
+        }
+
+        .coffee-card h3 {
+            margin: 18px 0 10px;
+            font-size: 23px;
+        }
+
+        .coffee-card p {
+            color: #806d60;
+            padding: 0 15px;
+            line-height: 1.5;
+        }
+
+        .price {
+            display: block;
+            color: #b4773d;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px 0 22px;
+        }
+
+        /* Special Banner */
+        .special {
+            padding: 75px 10%;
+            text-align: center;
+            background: #352219;
+            color: white;
+        }
+
+        .special h2 {
+            font-size: 38px;
+            color: #e0ad72;
+            margin-bottom: 15px;
+        }
+
+        .special p {
+            margin-bottom: 25px;
+        }
+
+        /* Footer */
+        footer {
+            background: #21140f;
+            color: #ddd;
+            text-align: center;
+            padding: 25px;
+        }
+
+        footer span {
+            color: #d9a66b;
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            .hero h1 {
+                font-size: 43px;
+            }
+
+            .coffee-container {
+                grid-template-columns: 1fr;
+            }
+
+            .section-title {
+                font-size: 29px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <header>
+        <div class="logo">☕ Brew Haven</div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#menu">Menu</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Start Your Day With <span>Fresh Coffee</span></h1>
+
+            <p>
+                Experience the perfect blend of rich flavors,
+                premium beans and unforgettable coffee moments.
+                Your happiness begins with a cup of coffee.
+            </p>
+
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="about" id="about">
+        <h2 class="section-title">About Our Coffee</h2>
+
+        <p>
+            Welcome to Brew Haven, where every cup tells a story.
+            We serve freshly brewed coffee made from carefully
+            selected premium coffee beans. Our mission is to make
+            every coffee moment special and memorable.
+        </p>
+    </section>
+
+    <!-- Menu -->
+    <section class="menu" id="menu">
+        <h2 class="section-title">Our Popular Coffee</h2>
+        <p>Discover your favorite coffee from our special collection.</p>
+
+        <div class="coffee-container">
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=600"
+                     alt="Espresso coffee">
+
+                <h3>Espresso</h3>
+                <p>Strong, rich and perfectly brewed coffee.</p>
+                <span class="price">₹120</span>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                     alt="Cappuccino">
+
+                <h3>Cappuccino</h3>
+                <p>Delicious coffee with creamy milk foam.</p>
+                <span class="price">₹180</span>
+            </div>
+
+            <div class="coffee-card">
+                <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=600"
+                     alt="Latte coffee">
+
+                <h3>Cafe Latte</h3>
+                <p>Smooth espresso blended with steamed milk.</p>
+                <span class="price">₹160</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Special Offer -->
+    <section class="special">
+        <h2>One Cup, Endless Happiness!</h2>
+        <p>Visit us today and enjoy the taste of freshly brewed coffee.</p>
+        <a href="#contact" class="btn">Visit Our Cafe</a>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <p>© 2026 <span>Brew Haven</span> | All Rights Reserved</p>
+        <p>Made with ☕ and Love</p>
+    </footer>
+
+</body>
+</html>
